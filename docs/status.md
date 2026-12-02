@@ -13,7 +13,7 @@
 
 **Next:**
 1. DONE 2026-12-02: test request reached the Sheet (confirmed by Asher).
-2. Asher: open the live link on a real phone.
+2. DONE 2026-12-02: site checked on a real phone (confirmed by Asher).
 3. Asher: send the link to at least 3 potential clients by Wed 2026-12-09.
 4. Asher: rewrite the About text.
 
