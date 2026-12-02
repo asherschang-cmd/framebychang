@@ -1,5 +1,7 @@
 # Status as of 2026-12-02
 
+**LIVE since 2026-12-02: https://asherschang-cmd.github.io/framebychang/** (checked: 7/7 photos load, 5 prices match, form and Instagram links correct, fonts and styles load)
+
 **Works (checked 2026-12-02 in the browser at 375 px phone width and 1280 px desktop):**
 - index.html + style.css: hero, about, 6-photo grid, 5 packages, request button, Instagram footer
 - All 7 images load (checked again 2026-12-02 after adding couples-2); prices on the page match docs/decisions.md
@@ -11,8 +13,9 @@
 
 **Next:**
 1. Asher: submit one test request from a phone; confirm a row appears in the Sheet within 1 minute.
-2. Create GitHub repo on github.com (public, needed for free Pages [unchecked]) and upload.
-3. Turn on GitHub Pages; test on a real phone; send a test request.
+2. Asher: open the live link on a real phone.
+3. Asher: send the link to at least 3 potential clients by Wed 2026-12-09.
+4. Asher: rewrite the About text.
 
 **Deadline:** Wed 2026-12-09. Aim before finals start Fri Dec 4 if possible.
 2 couples photos as of 2026-12-02 (couples-1, couples-2). Name FramebyChang and @framebychang added 2026-12-02.

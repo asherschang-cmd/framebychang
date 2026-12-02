@@ -1,5 +1,8 @@
 # Decisions (newest first)
 
+## 2026-12-02: Public repo includes notes
+Options: upload everything · site files only · Chosen: everything · Why: notes backed up; no client data in them; competitor prices already public · Revisit if: notes ever need client details or private strategy.
+
 ## 2026-12-02: Business name, Instagram, more locations
 - Business name: FramebyChang (since 2026-12-02). Instagram: @framebychang.
 - Grad Classic: 3 locations (since 2026-12-02). History: 2 locations until 2026-12-02.

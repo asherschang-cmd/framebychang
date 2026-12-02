@@ -6,8 +6,8 @@ It shows photos and packages with prices, and collects session requests through 
 Its main job: a credible link Asher can send to potential clients. Live by Wed 2026-12-09.
 
 ## Commands
-- Run locally: open `index.html` in a browser (no install needed). (index.html not built yet as of 2026-12-02.)
-- Publish: push to GitHub; GitHub Pages serves the site. (Not set up yet as of 2026-12-02.)
+- Run locally: open `index.html` in a browser (no install needed).
+- Publish: `git push`; GitHub Pages serves main at https://asherschang-cmd.github.io/framebychang/ (live since 2026-12-02).
 - Test: open the live page on a phone-sized screen; submit a test request and confirm it appears in the Google Sheet within 1 minute.
 
 ## Session-start routine
