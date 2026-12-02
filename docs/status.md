@@ -2,7 +2,7 @@
 
 **Works (checked 2026-12-02 in the browser at 375 px phone width and 1280 px desktop):**
 - index.html + style.css: hero, about, 6-photo grid, 5 packages, request button, Instagram footer
-- All 6 images load; prices on the page match docs/decisions.md
+- All 7 images load (checked again 2026-12-02 after adding couples-2); prices on the page match docs/decisions.md
 - Photos resized from 64.6 MB total to about 1.2 MB, no GPS metadata, neutral file names (no client names)
 
 **Placeholders still in index.html (search for TODO):**
