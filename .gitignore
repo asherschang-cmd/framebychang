@@ -1,0 +1,23 @@
+# Secrets: never save these
+.env
+.env.*
+*.key
+credentials*.json
+
+# Original full-size photos: only compressed copies go on the site
+originals/
+*.CR2
+*.CR3
+*.NEF
+*.ARW
+*.RAW
+*.psd
+
+# Client data exports: these belong in the private Google Sheet only
+*.csv
+*.xlsx
+
+# System clutter
+.DS_Store
+Thumbs.db
+desktop.ini
