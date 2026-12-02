@@ -1,11 +1,18 @@
 # Decisions (newest first)
 
+## 2026-12-02: Business name, Instagram, more locations
+- Business name: FramebyChang (since 2026-12-02). Instagram: @framebychang.
+- Grad Classic: 3 locations (since 2026-12-02). History: 2 locations until 2026-12-02.
+- Grad Full: 5 locations (since 2026-12-02). History: 3 campus spots until 2026-12-02.
+- Couples packages unchanged.
+Why: Asher's choice. Watch: 5 locations in 90 minutes leaves about 18 minutes per spot including walking.
+
 ## 2026-12-02: Price below market (draft packages)
 Options: below market · market median (about $350 grad) · above market · Chosen: below market, using Claude's draft · Why: newer portfolio, no reviews yet; Lubbock median grad entry $362.50, couples 1 hr $400 (docs/research/pricing-2026-12-02.md) · Revisit if: spring bookings fill up, or after 10+ paid sessions.
 Packages (since 2026-12-02):
 - Grad Mini $150: 30 min, 1 location, 25+ photos
-- Grad Classic $250: 1 hr, 2 locations, 2 outfits, 50+ photos
-- Grad Full $350: 90 min, 3 campus spots, 75+ photos
+- Grad Classic $250: 1 hr, 3 locations, 2 outfits, 50+ photos (2 locations until 2026-12-02)
+- Grad Full $350: 90 min, 5 locations, 75+ photos (3 campus spots until 2026-12-02)
 - Couples Mini $125: 30 min, 20+ photos
 - Couples Classic $200: 1 hr, 1 to 2 locations, 40+ photos
 
