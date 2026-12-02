@@ -1,5 +1,8 @@
 # Decisions (newest first)
 
+## 2026-12-02: Custom domain framebychang.com via Cloudflare
+Options: framebychang.com · .net · .photo · framebychangphoto.com · wait until spring · Chosen: framebychang.com at Cloudflare Registrar · Why: matches @framebychang; .com is what people type; about $10.46/yr (third-party list cfdomainpricing.com, 2026-12-02, confirm at checkout) · Availability: .com not registered per Verisign RDAP 2026-12-02 · Note: Cloudflare-registered domains must use Cloudflare DNS · Asher does the purchase; Claude does not buy or sign up.
+
 ## 2026-12-02: Public repo includes notes
 Options: upload everything · site files only · Chosen: everything · Why: notes backed up; no client data in them; competitor prices already public · Revisit if: notes ever need client details or private strategy.
 
