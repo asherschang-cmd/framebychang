@@ -4,7 +4,7 @@
 Pricing research done: docs/research/pricing-2026-12-02.md.
 
 **Next:**
-1. Asher: export 6 to 10 grad and couples photos as JPEGs; choose price positioning and final packages.
+1. Asher: export 6 to 10 grad and couples photos as JPEGs. Packages set 2026-12-02 (see docs/decisions.md).
 2. Build index.html (one page) and the Google Form.
 3. Create GitHub repo through github.com (GitHub CLI is not installed on this computer, checked 2026-12-02).
 4. Publish on GitHub Pages; test on a phone; send a test request.

@@ -1,5 +1,14 @@
 # Decisions (newest first)
 
+## 2026-12-02: Price below market (draft packages)
+Options: below market · market median (about $350 grad) · above market · Chosen: below market, using Claude's draft · Why: newer portfolio, no reviews yet; Lubbock median grad entry $362.50, couples 1 hr $400 (docs/research/pricing-2026-12-02.md) · Revisit if: spring bookings fill up, or after 10+ paid sessions.
+Packages (since 2026-12-02):
+- Grad Mini $150: 30 min, 1 location, 25+ photos
+- Grad Classic $250: 1 hr, 2 locations, 2 outfits, 50+ photos
+- Grad Full $350: 90 min, 3 campus spots, 75+ photos
+- Couples Mini $125: 30 min, 20+ photos
+- Couples Classic $200: 1 hr, 1 to 2 locations, 40+ photos
+
 ## 2026-12-02: Build approach
 Options: hand-coded HTML on GitHub Pages + Google Form · Google Sites · Netlify Forms · Chosen: GitHub Pages + Google Form · Why: free, launches this week, requests land in a Sheet, builds coding skills · Revisit if: Asher wants live calendar booking or deposits.
 
