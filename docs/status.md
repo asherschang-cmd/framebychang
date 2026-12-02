@@ -12,7 +12,7 @@
 - About text (draft; Asher to rewrite)
 
 **Next:**
-1. Asher: submit one test request from a phone; confirm a row appears in the Sheet within 1 minute.
+1. DONE 2026-12-02: test request reached the Sheet (confirmed by Asher).
 2. Asher: open the live link on a real phone.
 3. Asher: send the link to at least 3 potential clients by Wed 2026-12-09.
 4. Asher: rewrite the About text.
