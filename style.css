@@ -1,0 +1,83 @@
+/* COLORS: named once here, used everywhere below. Change a color in one place. */
+:root {
+  --ivory: #faf7f2;   /* page background */
+  --ink: #2b2522;     /* main text */
+  --muted: #6f655e;   /* secondary text */
+  --accent: #8c2f26;  /* buttons and highlights: a warm brick red */
+  --line: #e6ded3;    /* thin borders */
+}
+
+/* RESET: makes every browser start from the same spacing rules. */
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--ivory);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; line-height: 1.15; }
+h2 { font-size: 2.2rem; margin-bottom: 1rem; text-align: center; }
+h3 { font-size: 1.6rem; margin: 2rem 0 1rem; text-align: center; }
+
+img { display: block; max-width: 100%; }
+
+/* BUTTON: one style for every button so they all match. */
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.btn:hover { filter: brightness(1.1); }
+
+/* HERO: photo fills the first screen; text sits on a dark fade at the bottom so it stays readable. */
+.hero { position: relative; height: 100svh; min-height: 520px; overflow: hidden; }
+.hero-img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+.hero-text {
+  position: absolute; inset: auto 0 0 0;
+  padding: 3rem 1.5rem 2.5rem;
+  color: #fff; text-align: center;
+  background: linear-gradient(transparent, rgba(0,0,0,0.65));
+}
+.hero h1 { font-size: clamp(2.4rem, 8vw, 4rem); }
+.eyebrow { letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.8rem; }
+.tagline { margin: 0.25rem 0 1.25rem; font-size: 1.1rem; }
+
+/* SECTIONS: same width and breathing room for each block. */
+section { max-width: 1000px; margin: 0 auto; padding: 4rem 1.25rem; }
+.about p, .book p { max-width: 36rem; margin: 0 auto; text-align: center; color: var(--muted); }
+
+/* PHOTO GRID: 2 columns on a phone, 3 on a wider screen. Every photo is cropped to the same shape. */
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
+.grid img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 4px; }
+@media (min-width: 700px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+
+/* PACKAGE CARDS: stacked on a phone, side by side on a wider screen. */
+.cards { display: grid; gap: 1rem; }
+@media (min-width: 700px) { .cards { grid-template-columns: repeat(auto-fit, minmax(220px, 280px)); justify-content: center; } }
+.card {
+  background: #fff; border: 1px solid var(--line); border-radius: 8px;
+  padding: 1.5rem; text-align: center; position: relative;
+}
+.card.featured { border: 2px solid var(--accent); }
+.badge {
+  position: absolute; top: -0.8rem; left: 50%; transform: translateX(-50%);
+  background: var(--accent); color: #fff; font-size: 0.75rem; font-weight: 600;
+  padding: 0.15rem 0.75rem; border-radius: 999px; white-space: nowrap;
+}
+.card h4 { font-size: 1.5rem; }
+.price { font-size: 2rem; font-weight: 600; color: var(--accent); margin: 0.25rem 0 0.75rem; }
+.card ul { list-style: none; padding: 0; color: var(--muted); }
+
+/* BOOKING: centered call to action on a soft band. */
+.book { text-align: center; }
+.book .btn { margin-top: 1.5rem; }
+
+footer { text-align: center; padding: 2.5rem 1rem 3rem; border-top: 1px solid var(--line); }
+footer a { color: var(--accent); font-weight: 600; }
+.small { font-size: 0.8rem; color: var(--muted); margin-top: 0.5rem; }

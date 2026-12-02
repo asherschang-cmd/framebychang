@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- HEAD: settings the visitor never sees. -->
+  <meta charset="utf-8">
+  <!-- Makes the page fit a phone screen instead of showing a shrunken desktop page. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- The title shows in the browser tab and in Google results. TODO: your business name. -->
+  <title>Asher Chang Photography | Graduation &amp; Couples Photos in Lubbock</title>
+  <!-- The description is the preview text when the link is shared in a text or on Instagram. -->
+  <meta name="description" content="Graduation and couples photography in Lubbock, TX. See packages and request a session.">
+  <!-- Fonts from Google Fonts: a classic serif for headings, a clean sans-serif for body text. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- All the look (colors, spacing, layout) lives in style.css. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. HERO: the first screen. One strong photo, who you are, one button. -->
+  <header class="hero">
+    <img class="hero-img" src="images/grad-1.jpg" alt="Graduate celebrating with champagne in front of the university seal">
+    <div class="hero-text">
+      <p class="eyebrow">Lubbock, TX</p>
+      <!-- TODO: your business name -->
+      <h1>Asher Chang Photography</h1>
+      <p class="tagline">Graduation &amp; couples portraits</p>
+      <a class="btn" href="#book">Request a session</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. ABOUT: 2 or 3 sentences. TODO: rewrite in your own voice. -->
+    <section class="about">
+      <h2>Hi, I'm Asher</h2>
+      <p>I'm a Texas Tech student who photographs graduates and couples around Lubbock. I keep sessions relaxed so you look like yourself, and you get your edited photos in an online gallery.</p>
+    </section>
+
+    <!-- 3. PHOTOS: a grid. To add a photo, copy one <img> line and change the file name and alt text.
+         "alt" describes the photo for screen readers and for Google. "loading=lazy" waits to load
+         photos until the visitor scrolls near them, so the page opens faster on a phone. -->
+    <section class="work">
+      <h2>Recent work</h2>
+      <div class="grid">
+        <img src="images/grad-2.jpg" alt="Graduate in a white dress with a stole under campus archways" loading="lazy">
+        <img src="images/couples-1.jpg" alt="Couple walking hand in hand on a tree-lined lawn" loading="lazy">
+        <img src="images/grad-3.jpg" alt="Smiling student in a red coat giving the Guns Up sign under brick arches" loading="lazy">
+        <img src="images/grad-5.jpg" alt="Graduate sitting on the grass in a white dress and red boots" loading="lazy">
+        <img src="images/grad-4.jpg" alt="Close-up of hands holding a red graduation stole" loading="lazy">
+      </div>
+    </section>
+
+    <!-- 4. PACKAGES: prices set 2026-12-02 (see docs/decisions.md). Change a price here
+         and also in docs/decisions.md so the two never disagree. -->
+    <section class="packages" id="packages">
+      <h2>Packages</h2>
+
+      <h3>Graduation</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Mini</h4>
+          <p class="price">$150</p>
+          <ul><li>30 minutes</li><li>1 location</li><li>25+ edited photos</li></ul>
+        </article>
+        <!-- "featured" adds the highlight border: the package most people should pick. -->
+        <article class="card featured">
+          <p class="badge">Most popular</p>
+          <h4>Classic</h4>
+          <p class="price">$250</p>
+          <ul><li>1 hour</li><li>2 locations, 2 outfits</li><li>50+ edited photos</li></ul>
+        </article>
+        <article class="card">
+          <h4>Full</h4>
+          <p class="price">$350</p>
+          <ul><li>90 minutes</li><li>3 campus spots</li><li>75+ edited photos</li></ul>
+        </article>
+      </div>
+
+      <h3>Couples</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Mini</h4>
+          <p class="price">$125</p>
+          <ul><li>30 minutes</li><li>1 location</li><li>20+ edited photos</li></ul>
+        </article>
+        <article class="card featured">
+          <p class="badge">Most popular</p>
+          <h4>Classic</h4>
+          <p class="price">$200</p>
+          <ul><li>1 hour</li><li>1 to 2 locations</li><li>40+ edited photos</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. BOOKING: the button opens your Google Form in a new tab.
+         TODO: replace FORM_LINK_HERE with your form's share link. -->
+    <section class="book" id="book">
+      <h2>Request a session</h2>
+      <p>Tell me your package and a few dates that work. I'll text you within a day to lock in a time.</p>
+      <a class="btn" href="FORM_LINK_HERE" target="_blank" rel="noopener">Open the request form</a>
+    </section>
+  </main>
+
+  <!-- 6. FOOTER: Instagram link. TODO: replace YOUR_HANDLE. -->
+  <footer>
+    <a href="https://www.instagram.com/YOUR_HANDLE/" target="_blank" rel="noopener">See more on Instagram</a>
+    <p class="small">Not affiliated with Texas Tech University.</p>
+  </footer>
+
+</body>
+</html>
