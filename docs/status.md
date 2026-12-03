@@ -1,10 +1,14 @@
 # Status as of 2026-12-02
 
+**Site address: https://framebychang.com (since 2026-12-02).** Old github.io link redirects.
+
 **Custom domain (2026-12-02):** framebychang.com registered at Cloudflare (expires 2027-12-02, auto-renew on).
 GitHub domain verification TXT record live; 9 DNS records match GitHub's values on 1.1.1.1 and 8.8.8.8;
 proxy set to DNS only. HTTP served by GitHub.com; www and old github.io link redirect to framebychang.com.
-PENDING: HTTPS certificate not issued yet (HTTPS to GitHub's IP failed 2026-12-02). Asher to tick "Enforce HTTPS"
-in repo Settings > Pages when it appears (GitHub: up to 24 hours).
+HTTPS live 2026-12-02: Let's Encrypt cert for framebychang.com (valid to 2027-03-02, GitHub renews it),
+Enforce HTTPS on, http redirects to https.
+PENDING: https://www.framebychang.com fails (cert covers only framebychang.com as of 2026-12-02).
+http://www redirects fine. Recheck www HTTPS on 2026-12-03.
 
 **LIVE since 2026-12-02: https://asherschang-cmd.github.io/framebychang/** (checked: 7/7 photos load, 5 prices match, form and Instagram links correct, fonts and styles load)
 
